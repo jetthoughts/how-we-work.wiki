@@ -13,7 +13,7 @@
    * [Join and create Post](http://tinyurl.com/y5u2t7hr)
    * [Posting](http://tinyurl.com/y4aujkfj)
 
-### Ask other team members to re-post/share/like/favorite posts
+### Ask other team members to re-post/share/like post
 We did it on the Discord `blog` channel.
 
 ### (optional) Share on your own Social Network profiles
