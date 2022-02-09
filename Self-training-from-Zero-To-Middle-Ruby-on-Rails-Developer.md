@@ -1,11 +1,11 @@
-Roadmap for Ruby on Rails Developers
+# Roadmap for Ruby on Rails Developers
 
 вот список курсов которые надо пройит и расшарить результаты прохожения для кандидата
 
-1. Ruby 
+1. Ruby:
 
-  a) https://academy.bigbinary.com/learn-ruby - пройти все и сделать все задания
-  b) https://www.hackerrank.com/domains/ruby - пройти все задания
+  * https://academy.bigbinary.com/learn-ruby - пройти все и сделать все задания
+  * https://www.hackerrank.com/domains/ruby - пройти все задания
 
 1. Rails 
 
