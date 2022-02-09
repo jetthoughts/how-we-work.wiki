@@ -1,21 +1,23 @@
-@Viktoriia Tsvyk#8130 @Ruslana#2499 вот список книг которые надо пройит и расшарить результаты прохожения для кандидата
+вот список курсов которые надо пройит и расшарить результаты прохожения для кандидата
 
-0. Ruby 
+1. Ruby 
+
   a) https://academy.bigbinary.com/learn-ruby - пройти все и сделать все задания
   b) https://www.hackerrank.com/domains/ruby - пройти все задания
 
 1. Rails 
+
   a) https://www.bigbinary.com/learn-rubyonrails-book - полностью пройти и создать приложение
   b) https://guides.rubyonrails.org/index.html пройти выбранные темы https://share.getcloudapp.com/o0uZLQ42
 
 2. Rails Testing
+
   a) https://thoughtbot.com/upcase/testing - пройти все курсы и решения
 
 3. GIT / Tools
 
   a) https://jtway.co/git-minimum-for-effective-project-development-841a0b865ef0  - изучить
   b) https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html - изучить
-
 
 2. OOP https://www.bigbinary.com/learn-object-oriented-programming - полностью изучить
 
