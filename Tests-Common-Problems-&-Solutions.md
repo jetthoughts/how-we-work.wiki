@@ -1,4 +1,4 @@
-Here are receipts to make simpler, stable and fast tests
+Here are receipts to make simpler, stable, and fast tests
 
 ## Time & Date Related
 
